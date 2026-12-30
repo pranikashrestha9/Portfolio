@@ -45,7 +45,7 @@ export default function HomePage() {
                 PRANIKA
                 <span>SHRESTHA</span>
               </h1>
-              <p className="hero-role">Backend .NET Software Engineer</p>
+              <p className="hero-role">Backend Software Engineer</p>
               <p className="hero-tagline">
                 Building reliable backend systems with C# and ASP.NET Core — from RESTful
                 APIs and data flows to modular business workflows.

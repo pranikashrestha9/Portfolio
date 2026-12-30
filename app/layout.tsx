@@ -5,7 +5,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Pranika Shrestha — Backend .NET Software Engineer",
   description:
-    "Pranika Shrestha — Backend Software Engineer in Kathmandu, Nepal. Building reliable backend systems with C# and ASP.NET Core.",
+    "Pranika Shrestha — Backend .NET Software Engineer in Kathmandu, Nepal. Building reliable backend systems with C# and ASP.NET Core.",
 };
 
 const mono = JetBrains_Mono({
